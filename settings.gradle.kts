@@ -1,5 +1,8 @@
 @file:Suppress("UnstableApiUsage")
 
+include(":blurexample")
+
+
 include(":visibilitychanged")
 include(":spotlight")
 include(":pinchtozoom")
