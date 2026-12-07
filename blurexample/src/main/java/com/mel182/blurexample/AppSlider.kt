@@ -8,10 +8,10 @@ import androidx.compose.ui.Modifier
 
 @Composable
 fun AppSlider(
+    modifier: Modifier = Modifier,
     value: Float = 0f,
     trackRange: ClosedFloatingPointRange<Float> = 0f..1f,
     title: String = "",
-    modifier: Modifier = Modifier,
     onValueChange: (Float) -> Unit
 ) {
 
