@@ -1,4 +1,4 @@
-package com.mel182.blurexample
+package com.mel182.blurexample.ui
 
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text

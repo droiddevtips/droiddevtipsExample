@@ -1,4 +1,4 @@
-package com.mel182.blurexample
+package com.mel182.blurexample.ui
 
 import android.os.Build
 import androidx.compose.foundation.Image
@@ -15,6 +15,23 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.mel182.blurexample.R
+
+/**
+ * Shows [content] only when gradient blur is supported (API 33+),
+ * otherwise shows the [UnSupportedFeature] message.
+ */
+@Composable
+fun RequiresGradientBlur(
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit
+) {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+        UnSupportedFeature(modifier = modifier)
+    } else {
+        content()
+    }
+}
 
 @Composable
 fun UnSupportedFeature(modifier: Modifier = Modifier) {

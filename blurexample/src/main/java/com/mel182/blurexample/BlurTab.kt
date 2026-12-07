@@ -16,19 +16,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
 
-data class BlurTab(
-    val title: String,
-    val content: @Composable () -> Unit
-)
 
-val blurTabs = listOf(
-    BlurTab("Vertical Gradient") { VerticalGradientBlur() },
-    BlurTab("Horizontal Gradient") { HorizontalGradientBlurScreen() },
-    BlurTab("Linear Gradient") { LinearBlurScreen() },
-    BlurTab("Radial Gradient") { RadialBlurScreen() },
-    BlurTab("Uniform") { UniformBlurScreen() },
-    BlurTab("Shader") { ShaderBlurScreen() },
-)
+
+
 
 @Composable
 private fun BlurImageContainer(modifier: Modifier) {
