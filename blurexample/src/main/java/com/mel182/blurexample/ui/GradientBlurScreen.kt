@@ -56,7 +56,7 @@ fun GradientBlurScreen(
         Box(modifier = modifier.fillMaxSize()) {
 
             Image(
-                painter = painterResource(id = com.mel182.blurexample.R.drawable.image),
+                painter = painterResource(id = R.drawable.image),
                 contentDescription = null,
                 modifier = Modifier
                     .padding(top = 25.dp)

@@ -9,15 +9,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.BlurredEdgeTreatment
-import androidx.compose.ui.draw.blur
-import androidx.compose.ui.graphics.blur.BlurRadiusSpec
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.unit.DpOffset
-import androidx.compose.ui.unit.dp
-
-
-
 
 
 @Composable
@@ -33,42 +25,6 @@ private fun BlurImageContainer(modifier: Modifier) {
                 .align(Alignment.Center)
         )
     }
-}
-
-@Composable
-fun LinearBlurScreen() {
-    BlurImageContainer(
-        Modifier.blur(
-            blurRadiusSpec = BlurRadiusSpec.linearGradient(
-                startRadius = 0.dp,
-                endRadius = 45.dp,
-                start = DpOffset(0.dp, 0.dp),
-                end = DpOffset(400.dp, 300.dp)
-            ),
-            edgeTreatment = BlurredEdgeTreatment.Rectangle,
-        )
-    )
-}
-
-@Composable
-fun RadialBlurScreen() {
-    BlurImageContainer(
-        Modifier.blur(
-            blurRadiusSpec = BlurRadiusSpec.radialGradient(
-                startRadius = 0.dp,
-                endRadius = 15.dp,
-                center = DpOffset(200.dp, 200.dp)
-            ),
-            edgeTreatment = BlurredEdgeTreatment.Rectangle,
-        )
-    )
-}
-
-@Composable
-fun UniformBlurScreen() {
-    BlurImageContainer(
-        Modifier.blur(radius = 15.dp, edgeTreatment = BlurredEdgeTreatment.Rectangle)
-    )
 }
 
 @Composable
