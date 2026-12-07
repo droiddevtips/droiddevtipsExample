@@ -31,10 +31,10 @@ fun LinearGradientBlurScreen(modifier: Modifier = Modifier) {
 
     RequiresGradientBlur(modifier = modifier) {
 
-        var startOffset by remember { mutableStateOf(DpOffset.Zero) }
-        var endOffset by remember { mutableStateOf(DpOffset.Zero) }
+        var startOffset by remember { mutableStateOf(DpOffset(x = 0.dp, y = 164.dp)) }
+        var endOffset by remember { mutableStateOf(DpOffset(x = 0.dp, y = 31.2.dp)) }
         var startRadius by remember { mutableFloatStateOf(0f) }
-        var endRadius by remember { mutableFloatStateOf(6f) }
+        var endRadius by remember { mutableFloatStateOf(309f) }
         var alpha by remember { mutableFloatStateOf(1f) }
         var selectedShape by rememberSaveable { mutableStateOf(BlurShapeOption.Rectangle) }
         val shape = selectedShape.shape
@@ -73,6 +73,8 @@ fun LinearGradientBlurScreen(modifier: Modifier = Modifier) {
 
                 OffsetSlider(
                     value = startOffset,
+                    xRange = 0f..150f,
+                    yRange = 0f..300f,
                     xTitle = "start x: ${"%.1f".format(startOffset.x.value)} dp",
                     yTitle = "start y: ${"%.1f".format(startOffset.y.value)} dp",
                 ) { newOffset ->
@@ -81,6 +83,8 @@ fun LinearGradientBlurScreen(modifier: Modifier = Modifier) {
 
                 OffsetSlider(
                     value = endOffset,
+                    xRange = 0f..150f,
+                    yRange = 0f..300f,
                     xTitle = "end x: ${"%.1f".format(endOffset.x.value)} dp",
                     yTitle = "end y: ${"%.1f".format(endOffset.y.value)} dp",
                 ) { newOffset ->

@@ -26,7 +26,7 @@ import com.mel182.blurexample.R
 @Composable
 fun UniformBlurScreen(modifier: Modifier = Modifier) {
 
-    var radius by remember { mutableIntStateOf(0) }
+    var radius by remember { mutableIntStateOf(24) }
     var alpha by remember { mutableFloatStateOf(1f) }
 
     Box(modifier = modifier.fillMaxSize()) {

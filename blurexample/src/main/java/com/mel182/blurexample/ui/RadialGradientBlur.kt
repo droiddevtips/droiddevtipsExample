@@ -34,7 +34,7 @@ fun RadialGradientBlur(modifier: Modifier = Modifier) {
     RequiresGradientBlur(modifier = modifier) {
 
         var startRadius by remember { mutableFloatStateOf(0f) }
-        var endRadius by remember { mutableFloatStateOf(6f) }
+        var endRadius by remember { mutableFloatStateOf(15f) }
         var fallOffRadius by remember { mutableStateOf(Dp.Unspecified) }
         var alpha by remember { mutableFloatStateOf(1f) }
         var selectedShape by rememberSaveable { mutableStateOf(BlurShapeOption.Rectangle) }
