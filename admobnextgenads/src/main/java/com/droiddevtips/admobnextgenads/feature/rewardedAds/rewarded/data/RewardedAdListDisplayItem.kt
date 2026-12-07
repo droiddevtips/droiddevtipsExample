@@ -6,7 +6,7 @@ import kotlinx.parcelize.Parcelize
 /**
  * This is the rewarded ad list item data model
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Parcelize
 data class RewardedAdListDisplayItem(

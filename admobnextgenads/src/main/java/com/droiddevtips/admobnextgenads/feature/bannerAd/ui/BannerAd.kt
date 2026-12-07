@@ -49,7 +49,7 @@ import kotlinx.coroutines.launch
 /**
  * The banner ad composable
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @OptIn(ExperimentalPagerApi::class)
 @Composable

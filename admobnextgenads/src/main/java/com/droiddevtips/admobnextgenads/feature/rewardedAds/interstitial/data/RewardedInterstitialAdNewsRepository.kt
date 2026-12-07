@@ -5,7 +5,7 @@ import com.droiddevtips.admobnextgenads.feature.rewardedAds.rewarded.data.Reward
 /**
  * The rewarded interstitial ad news repository interface
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 interface RewardedInterstitialAdNewsRepository {
 

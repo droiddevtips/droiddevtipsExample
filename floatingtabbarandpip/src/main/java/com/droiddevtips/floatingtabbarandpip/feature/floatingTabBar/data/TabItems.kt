@@ -5,7 +5,7 @@ import com.droiddevtips.floatingtabbarandpip.R
 /**
  * The tab item tabs items
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 data class TabItem(val tabIcon: Int, val title: Int)
 

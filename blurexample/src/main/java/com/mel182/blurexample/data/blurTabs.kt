@@ -6,6 +6,11 @@ import com.mel182.blurexample.ui.RadialGradientBlur
 import com.mel182.blurexample.ui.UniformBlurScreen
 import com.mel182.blurexample.ui.VerticalGradientBlur
 
+/**
+ * Blur tabs item list containing [BlurTab] items
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
+ */
 val blurTabs = listOf(
     BlurTab("Vertical Gradient") { VerticalGradientBlur() },
     BlurTab("Horizontal Gradient") { HorizontalGradientBlurScreen() },

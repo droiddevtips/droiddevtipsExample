@@ -6,7 +6,7 @@ import kotlinx.parcelize.Parcelize
 /**
  * Main nested nav route
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Parcelize
 sealed class MainNestedNavRoute(val route:String): Parcelable {

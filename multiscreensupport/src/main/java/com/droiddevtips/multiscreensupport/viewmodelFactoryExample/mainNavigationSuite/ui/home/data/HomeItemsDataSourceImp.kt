@@ -11,7 +11,7 @@ import kotlinx.coroutines.withContext
 /**
  * The Home items data source implementation which implement the [ListDetailItemDataSource] interface.
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 class HomeItemsDataSourceImp: ListDetailItemDataSource {
 

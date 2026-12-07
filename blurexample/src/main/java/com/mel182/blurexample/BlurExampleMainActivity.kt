@@ -37,6 +37,11 @@ import com.droiddevtips.appwindowsizeandorientationdetector.deviceDetectorCurren
 import com.droiddevtips.typography.DroidDevTipsTheme
 import com.mel182.blurexample.data.blurTabs
 
+/**
+ * Blur example main activity
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
+ */
 class BlurExampleMainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

@@ -28,6 +28,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.isSpecified
 import com.mel182.blurexample.R
 
+/**
+ * Radial gradient blur composable
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
+ */
 @Composable
 fun RadialGradientBlur(modifier: Modifier = Modifier) {
 

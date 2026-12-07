@@ -31,7 +31,7 @@ import com.google.android.libraries.ads.mobile.sdk.common.LoadAdError
 /**
  * This is the Banner anchored ad composable view
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun BannerAdAnchoredView(bannerAdUnit: NextGenAdUnit) {

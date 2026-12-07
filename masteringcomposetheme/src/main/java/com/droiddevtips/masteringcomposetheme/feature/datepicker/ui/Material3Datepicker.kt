@@ -39,7 +39,7 @@ import com.droiddevtips.masteringcomposetheme.feature.customCard.ui.AppCustomCar
 /**
  * These are the date and time picker examples
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun Material3DatePicker(modifier: Modifier = Modifier) {

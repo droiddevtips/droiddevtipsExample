@@ -19,7 +19,7 @@ import com.droiddevtips.masteringcomposetheme.feature.customCard.ui.AppCustomCar
 /**
  * This is the material 3 buttons example in jetpack compose
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun Material3ButtonExample(modifier: Modifier = Modifier) {

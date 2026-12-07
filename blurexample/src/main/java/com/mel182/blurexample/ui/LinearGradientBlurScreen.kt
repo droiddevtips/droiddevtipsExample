@@ -26,6 +26,11 @@ import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 
+/**
+ * Linear gradient blur screen
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
+ */
 @Composable
 fun LinearGradientBlurScreen(modifier: Modifier = Modifier) {
 

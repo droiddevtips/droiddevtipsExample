@@ -3,7 +3,7 @@ package com.droiddevtips.admobnextgenads.feature.main
 /**
  * The nav controller routes
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 sealed class Route(val route: String) {
     data object Home: Route("home")

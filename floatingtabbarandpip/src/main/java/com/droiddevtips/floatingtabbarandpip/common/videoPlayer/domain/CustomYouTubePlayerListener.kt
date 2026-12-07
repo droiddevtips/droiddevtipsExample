@@ -8,7 +8,7 @@ import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.Abs
 /**
  * The custom YouTube player listener, a subclass of [com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.AbstractYouTubePlayerListener]
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 class CustomYouTubePlayerListener(
     private val action: (YouTubePlayerConfigAction) -> Unit,

@@ -20,6 +20,8 @@ import com.mel182.blurexample.R
 /**
  * Shows [content] only when gradient blur is supported (API 33+),
  * otherwise shows the [UnSupportedFeature] message.
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun RequiresGradientBlur(

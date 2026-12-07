@@ -11,7 +11,7 @@ import androidx.compose.ui.unit.Dp
 
 /**
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 
 fun Modifier.clickableWithPrimaryColorRipple(radius: Dp = Dp.Unspecified, onClick: () -> Unit): Modifier = this.composed {

@@ -21,7 +21,7 @@ import kotlin.time.Duration.Companion.milliseconds
 /**
  * This is the rewarded interstitial view model
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 class RewardedInterstitialViewModel(
     private val savedStateHandle: SavedStateHandle,

@@ -14,7 +14,7 @@ import com.droiddevtips.typography.typography.droidDevTipsTypography
 /**
  * This is the custom Droid Dev Tips theme
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 
 val DarkColorScheme = darkColorScheme(

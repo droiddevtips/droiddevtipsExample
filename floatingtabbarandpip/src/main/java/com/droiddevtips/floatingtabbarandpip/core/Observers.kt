@@ -12,7 +12,7 @@ import kotlinx.coroutines.withContext
 /**
  * The event observer
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun <T> ObserveEvents(

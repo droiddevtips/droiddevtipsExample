@@ -23,7 +23,7 @@ import kotlinx.coroutines.launch
 /**
  * The video player view model
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 class VideoPlayerViewModel(private val repository: VideoRepository) : ViewModel() {
 

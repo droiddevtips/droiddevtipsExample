@@ -41,7 +41,7 @@ import kotlinx.coroutines.launch
 /**
  * This is the native ad composable view
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 
 @Composable

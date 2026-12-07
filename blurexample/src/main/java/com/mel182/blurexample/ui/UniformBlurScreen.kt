@@ -23,6 +23,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 
+/**
+ * Uniform blur screen composable
+ * Created by Melchior Vrolijk
+ * Droid Dev Tips (c) 2026. All rights reserved.
+ */
 @Composable
 fun UniformBlurScreen(modifier: Modifier = Modifier) {
 

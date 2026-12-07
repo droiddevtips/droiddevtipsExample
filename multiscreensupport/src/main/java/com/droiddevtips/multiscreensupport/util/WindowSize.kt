@@ -12,7 +12,7 @@ import androidx.window.core.layout.WindowSizeClass.Companion.WIDTH_DP_MEDIUM_LOW
 /**
  * The App window size and orientation that can be used within the entire application.
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun currentWindowSize(): AppWindowSizeAndOrientation {

@@ -10,7 +10,7 @@ import com.droiddevtips.admobnextgenads.feature.rewardedAds.rewarded.data.reposi
 /**
  * The rewarded ad view model factory
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 class RewardedAdViewModelFactory(private val repository: RewardedAdNewsRepository, private val adFetcher: AdFetcher): ViewModelProvider.Factory {
 

@@ -17,7 +17,7 @@ import com.droiddevtips.floatingtabbarandpip.common.videoList.ui.VideoListDispla
 /**
  * The video grid list view
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun VideoGridList(

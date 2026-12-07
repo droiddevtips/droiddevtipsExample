@@ -2,7 +2,7 @@ package com.droiddevtips.multiscreensupport.common.data
 
 /**
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 sealed class MultiScreenSupportRoute(val route: String) {
 

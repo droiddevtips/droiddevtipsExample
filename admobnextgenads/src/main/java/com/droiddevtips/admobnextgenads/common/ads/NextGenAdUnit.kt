@@ -6,7 +6,7 @@ import kotlinx.parcelize.Parcelize
 /**
  * The next gen ad units
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Parcelize
 sealed class NextGenAdUnit(val id: String, val contentUrl: String, val key: String): Parcelable {

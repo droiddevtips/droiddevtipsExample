@@ -24,7 +24,7 @@ import com.droiddevtips.masteringcomposetheme.feature.checkbox.data.Fruit
 /**
  * These are the composable checkbox examples
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun CheckBoxExample(modifier: Modifier = Modifier) {

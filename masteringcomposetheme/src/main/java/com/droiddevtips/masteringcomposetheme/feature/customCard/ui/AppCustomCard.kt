@@ -16,7 +16,7 @@ import androidx.compose.ui.unit.dp
 /**
  * This is the base app custom card composable that will be used within the entire app.
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 internal fun AppCustomCard(

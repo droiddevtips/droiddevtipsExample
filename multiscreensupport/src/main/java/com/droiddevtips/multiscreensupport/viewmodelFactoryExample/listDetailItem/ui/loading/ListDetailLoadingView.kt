@@ -15,7 +15,7 @@ import com.droiddevtips.multiscreensupport.common.data.AppString
 /**
  * The list detail loading composable view
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun ListDetailLoadingView(modifier: Modifier = Modifier) {

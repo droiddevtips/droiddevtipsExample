@@ -12,7 +12,7 @@ import com.droiddevtips.floatingtabbarandpip.core.ObserveEvents
 /**
  * The main video list composable view
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 @Composable
 fun MainVideoListView(

@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.IntSize
 /**
  * The shimmer effect composable modifier extensions
  * Created by Melchior Vrolijk
- * Droid Dev Tips (c) 2025. All rights reserved.
+ * Droid Dev Tips (c) 2026. All rights reserved.
  */
 fun Modifier.shimmerEffect(): Modifier = composed {
 
