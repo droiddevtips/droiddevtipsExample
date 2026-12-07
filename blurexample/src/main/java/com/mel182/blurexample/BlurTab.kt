@@ -23,7 +23,7 @@ data class BlurTab(
 
 val blurTabs = listOf(
     BlurTab("Vertical Gradient") { VerticalGradientBlur() },
-    BlurTab("Horizontal Gradient") { HorizontalBlurScreen() },
+    BlurTab("Horizontal Gradient") { HorizontalGradientBlurScreen() },
     BlurTab("Linear Gradient") { LinearBlurScreen() },
     BlurTab("Radial Gradient") { RadialBlurScreen() },
     BlurTab("Uniform") { UniformBlurScreen() },
@@ -31,7 +31,7 @@ val blurTabs = listOf(
 )
 
 @Composable
-private fun BlurImageContainer(blurModifier: Modifier) {
+private fun BlurImageContainer(modifier: Modifier) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
             painter = painterResource(id = R.drawable.image),
@@ -39,40 +39,10 @@ private fun BlurImageContainer(blurModifier: Modifier) {
             modifier = Modifier
                 .fillMaxWidth()
                 .aspectRatio(9f / 7f)
-                .then(blurModifier)
+                .then(modifier)
                 .align(Alignment.Center)
         )
     }
-}
-
-@Composable
-fun VerticalBlurScreen() {
-    BlurImageContainer(
-        Modifier.blur(
-            blurRadiusSpec = BlurRadiusSpec.linearGradient(
-                startRadius = 0.dp,
-                endRadius = 45.dp,
-                start = DpOffset(0.dp, 0.dp),
-                end = DpOffset(0.dp, 300.dp)
-            ),
-            edgeTreatment = BlurredEdgeTreatment.Rectangle,
-        )
-    )
-}
-
-@Composable
-fun HorizontalBlurScreen() {
-    BlurImageContainer(
-        Modifier.blur(
-            blurRadiusSpec = BlurRadiusSpec.linearGradient(
-                startRadius = 0.dp,
-                endRadius = 45.dp,
-                start = DpOffset(0.dp, 0.dp),
-                end = DpOffset(400.dp, 0.dp)
-            ),
-            edgeTreatment = BlurredEdgeTreatment.Rectangle,
-        )
-    )
 }
 
 @Composable
