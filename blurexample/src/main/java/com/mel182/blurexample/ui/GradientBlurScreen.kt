@@ -36,6 +36,7 @@ import androidx.compose.ui.graphics.blur.BlurRadiusSpec
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.mel182.blurexample.R
 import com.mel182.blurexample.data.GradientScreenType
 
 @Composable
@@ -136,10 +137,10 @@ fun GradientBlurScreen(
 }
 
 enum class BlurShapeOption(@StringRes val labelRes: Int, val shape: Shape) {
-    Rectangle(_root_ide_package_.com.mel182.blurexample.R.string.shape_rectangle, RectangleShape),
-    RoundedCorner(_root_ide_package_.com.mel182.blurexample.R.string.shape_rounded_corner, RoundedCornerShape(16.dp)),
-    Circle(_root_ide_package_.com.mel182.blurexample.R.string.shape_circle, CircleShape),
-    CutCorner(_root_ide_package_.com.mel182.blurexample.R.string.shape_cut_corner, CutCornerShape(24.dp))
+    Rectangle(R.string.shape_rectangle, RectangleShape),
+    RoundedCorner(R.string.shape_rounded_corner, RoundedCornerShape(16.dp)),
+    Circle(R.string.shape_circle, CircleShape),
+    CutCorner(R.string.shape_cut_corner, CutCornerShape(24.dp))
 }
 
 @Composable
@@ -160,7 +161,7 @@ fun BlurShapeDropdown(
             onValueChange = {},
             readOnly = true,
             singleLine = true,
-            label = { Text(stringResource(_root_ide_package_.com.mel182.blurexample.R.string.edge_shape)) },
+            label = { Text(stringResource(R.string.edge_shape)) },
             trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded) },
             modifier = Modifier
                 .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)

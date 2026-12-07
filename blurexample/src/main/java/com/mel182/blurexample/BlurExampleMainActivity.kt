@@ -35,6 +35,7 @@ import com.droiddevtips.appwindowsizeandorientationdetector.Device
 import com.droiddevtips.appwindowsizeandorientationdetector.DeviceOrientation
 import com.droiddevtips.appwindowsizeandorientationdetector.deviceDetectorCurrentWindowSize
 import com.droiddevtips.typography.DroidDevTipsTheme
+import com.mel182.blurexample.data.blurTabs
 
 class BlurExampleMainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

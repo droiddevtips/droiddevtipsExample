@@ -1,9 +1,10 @@
 <resources>
     <string name="app_name">BlurExample</string>
 
-    <string name="blur_start_radius">Blur start radius: %1$d°</string>
+    <string name="blur_start_radius">Blur start radius: %1$ds</string>
     <string name="blur_end_radius">Blur end radius: %1$d°</string>
     <string name="blur_alpha">Blur alpha: %1$d%%</string>
+    <string name="fall_off_radius">Fall off radius: %1$d°</string>
 
     <string name="edge_shape">Edge shape</string>
     <string name="shape_rectangle">Rectangle</string>
