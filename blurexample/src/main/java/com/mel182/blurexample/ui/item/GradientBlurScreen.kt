@@ -3,7 +3,6 @@ package com.mel182.blurexample.ui.item
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
@@ -41,7 +40,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 import com.mel182.blurexample.data.GradientScreenType
-import com.mel182.blurexample.ui.item.AppSlider
+import com.mel182.blurexample.ui.RequiresGradientBlur
 
 /**
  * Blur gradient blur screen composable
@@ -54,7 +53,7 @@ fun GradientBlurScreen(
     modifier: Modifier = Modifier
 ) {
 
-    _root_ide_package_.com.mel182.blurexample.ui.RequiresGradientBlur(modifier = modifier) {
+    RequiresGradientBlur(modifier = modifier) {
 
         var startRadius by remember { mutableFloatStateOf(0f) }
         var endRadius by remember { mutableFloatStateOf(18f) }
