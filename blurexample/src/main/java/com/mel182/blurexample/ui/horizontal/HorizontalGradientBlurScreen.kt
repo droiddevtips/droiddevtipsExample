@@ -1,4 +1,4 @@
-package com.mel182.blurexample.ui
+package com.mel182.blurexample.ui.horizontal
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
