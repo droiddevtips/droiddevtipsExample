@@ -1,7 +1,8 @@
-package com.mel182.blurexample.ui
+package com.mel182.blurexample.ui.item
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
@@ -9,9 +10,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
@@ -51,15 +54,20 @@ fun GradientBlurScreen(
     modifier: Modifier = Modifier
 ) {
 
-    RequiresGradientBlur(modifier = modifier) {
+    _root_ide_package_.com.mel182.blurexample.ui.RequiresGradientBlur(modifier = modifier) {
 
         var startRadius by remember { mutableFloatStateOf(0f) }
-        var endRadius by remember { mutableFloatStateOf(32f) }
+        var endRadius by remember { mutableFloatStateOf(18f) }
         var alpha by remember { mutableFloatStateOf(1f) }
         var selectedShape by rememberSaveable { mutableStateOf(BlurShapeOption.Rectangle) }
         val shape = selectedShape.shape
 
-        Box(modifier = modifier.fillMaxSize()) {
+        Column(
+            modifier = modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
 
             Image(
                 painter = painterResource(id = R.drawable.image),
@@ -83,14 +91,14 @@ fun GradientBlurScreen(
                         },
                         edgeTreatment = BlurredEdgeTreatment(shape),
                         alpha = alpha
-                    ).align(alignment = Alignment.TopCenter)
+                    )
             )
 
             Column(
                 modifier = Modifier
                     .padding(all = 16.dp)
-                    .align(alignment = Alignment.BottomCenter)
-                    .padding(horizontal = 16.dp)
+                    .padding(horizontal = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
 
                 AppSlider(

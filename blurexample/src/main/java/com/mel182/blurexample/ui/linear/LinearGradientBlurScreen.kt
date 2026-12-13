@@ -30,8 +30,8 @@ import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
-import com.mel182.blurexample.ui.BlurShapeDropdown
-import com.mel182.blurexample.ui.BlurShapeOption
+import com.mel182.blurexample.ui.item.BlurShapeDropdown
+import com.mel182.blurexample.ui.item.BlurShapeOption
 import com.mel182.blurexample.ui.RequiresGradientBlur
 import com.mel182.blurexample.ui.item.AppSlider
 import com.mel182.blurexample.ui.item.OffsetSliderContainer

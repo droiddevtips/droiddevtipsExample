@@ -3,6 +3,7 @@ package com.mel182.blurexample.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.mel182.blurexample.data.GradientScreenType
+import com.mel182.blurexample.ui.item.GradientBlurScreen
 
 /**
  * Horizontal gradient blur screen

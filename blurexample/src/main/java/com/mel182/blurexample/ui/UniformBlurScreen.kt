@@ -23,6 +23,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 import com.mel182.blurexample.ui.item.AppSlider
+import com.mel182.blurexample.ui.item.BlurShapeOption
 
 /**
  * Uniform blur screen composable
