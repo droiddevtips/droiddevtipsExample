@@ -22,6 +22,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
+import com.mel182.blurexample.ui.item.AppSlider
 
 /**
  * Uniform blur screen composable
@@ -72,7 +73,7 @@ fun UniformBlurScreen(modifier: Modifier = Modifier) {
                 value = alpha,
                 trackRange = 0f..1f,
                 title = stringResource(
-                    com.mel182.blurexample.R.string.blur_alpha,
+                    R.string.blur_alpha,
                     (alpha * 100).toInt()
                 )
             ) { value ->

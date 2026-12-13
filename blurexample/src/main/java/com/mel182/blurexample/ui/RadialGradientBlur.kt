@@ -27,6 +27,7 @@ import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.isSpecified
 import com.mel182.blurexample.R
+import com.mel182.blurexample.ui.item.AppSlider
 
 /**
  * Radial gradient blur composable
@@ -96,7 +97,10 @@ fun RadialGradientBlur(modifier: Modifier = Modifier) {
                 AppSlider(
                     value = if (fallOffRadius.isSpecified) fallOffRadius.value else 0f,
                     trackRange = 0f..360f,
-                    title = stringResource(R.string.fall_off_radius, if (fallOffRadius.isSpecified) fallOffRadius.value.toInt() else 0)
+                    title = stringResource(
+                        R.string.fall_off_radius,
+                        if (fallOffRadius.isSpecified) fallOffRadius.value.toInt() else 0
+                    )
                 ) { value ->
                     fallOffRadius = if (value == 0f) Dp.Unspecified else Dp(value)
                 }

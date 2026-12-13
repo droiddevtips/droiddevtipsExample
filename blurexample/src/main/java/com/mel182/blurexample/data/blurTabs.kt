@@ -1,7 +1,7 @@
 package com.mel182.blurexample.data
 
 import com.mel182.blurexample.ui.HorizontalGradientBlurScreen
-import com.mel182.blurexample.ui.LinearGradientBlurScreen
+import com.mel182.blurexample.ui.linear.LinearGradientBlurScreen
 import com.mel182.blurexample.ui.RadialGradientBlur
 import com.mel182.blurexample.ui.UniformBlurScreen
 import com.mel182.blurexample.ui.VerticalGradientBlur

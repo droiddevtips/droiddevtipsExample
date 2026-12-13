@@ -6,6 +6,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberSliderState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpOffset
@@ -30,13 +31,15 @@ fun OffsetSlider(
     Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
 
         Column {
-            val xSliderState = rememberSliderState(value = value.x.value, trackRange = xRange)
+            val xSliderState = key(xRange) {
+                rememberSliderState(value = value.x.value.coerceIn(xRange), trackRange = xRange)
+            }
             if (xTitle.isNotBlank()) {
                 Text(xTitle)
             }
             Slider(
                 state = xSliderState,
-                modifier = modifier,
+                modifier = Modifier,
                 onValueChange = {
                     xSliderState.value = it
                     onValueChange(value.copy(x = Dp(it)))
@@ -45,13 +48,15 @@ fun OffsetSlider(
         }
 
         Column {
-            val ySliderState = rememberSliderState(value = value.y.value, trackRange = yRange)
+            val ySliderState = key(yRange) {
+                rememberSliderState(value = value.y.value.coerceIn(yRange), trackRange = yRange)
+            }
             if (yTitle.isNotBlank()) {
                 Text(yTitle)
             }
             Slider(
                 state = ySliderState,
-                modifier = modifier,
+                modifier = Modifier,
                 onValueChange = {
                     ySliderState.value = it
                     onValueChange(value.copy(y = Dp(it)))

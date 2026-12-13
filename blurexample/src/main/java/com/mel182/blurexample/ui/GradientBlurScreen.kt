@@ -38,6 +38,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 import com.mel182.blurexample.data.GradientScreenType
+import com.mel182.blurexample.ui.item.AppSlider
 
 /**
  * Blur gradient blur screen composable
@@ -53,7 +54,7 @@ fun GradientBlurScreen(
     RequiresGradientBlur(modifier = modifier) {
 
         var startRadius by remember { mutableFloatStateOf(0f) }
-        var endRadius by remember { mutableFloatStateOf(12f) }
+        var endRadius by remember { mutableFloatStateOf(32f) }
         var alpha by remember { mutableFloatStateOf(1f) }
         var selectedShape by rememberSaveable { mutableStateOf(BlurShapeOption.Rectangle) }
         val shape = selectedShape.shape
@@ -96,7 +97,7 @@ fun GradientBlurScreen(
                     value = startRadius,
                     trackRange = 0f..360f,
                     title = stringResource(
-                        com.mel182.blurexample.R.string.blur_start_radius,
+                        R.string.blur_start_radius,
                         startRadius.toInt()
                     )
                 ) { value ->
@@ -107,7 +108,7 @@ fun GradientBlurScreen(
                     value = endRadius,
                     trackRange = 0f..360f,
                     title = stringResource(
-                        com.mel182.blurexample.R.string.blur_end_radius,
+                        R.string.blur_end_radius,
                         endRadius.toInt()
                     )
                 ) { value ->
@@ -118,7 +119,7 @@ fun GradientBlurScreen(
                     value = alpha,
                     trackRange = 0f..1f,
                     title = stringResource(
-                        com.mel182.blurexample.R.string.blur_alpha,
+                        R.string.blur_alpha,
                         (alpha * 100).toInt()
                     )
                 ) { value ->
