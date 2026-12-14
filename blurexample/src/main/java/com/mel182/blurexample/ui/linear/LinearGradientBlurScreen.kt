@@ -1,6 +1,5 @@
 package com.mel182.blurexample.ui.linear
 
-import android.util.Log
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -70,7 +69,6 @@ fun LinearGradientBlurScreen(modifier: Modifier = Modifier) {
                     .width(350.dp)
                     .aspectRatio(9f / 7f)
                     .onSizeChanged {
-                        Log.i("23", "Size: $it")
                         size = it
                         endOffset = DpOffset(size.width.dp, size.height.dp)
                     }

@@ -1,6 +1,7 @@
 package com.mel182.blurexample.ui.radial
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
@@ -78,7 +79,8 @@ fun RadialGradientBlur(modifier: Modifier = Modifier) {
             Column(
                 modifier = Modifier
                     .padding(all = 16.dp)
-                    .padding(horizontal = 16.dp)
+                    .padding(horizontal = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
 
                 AppSlider(
