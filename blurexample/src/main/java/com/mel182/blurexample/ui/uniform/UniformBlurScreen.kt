@@ -1,4 +1,4 @@
-package com.mel182.blurexample.ui
+package com.mel182.blurexample.ui.uniform
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box

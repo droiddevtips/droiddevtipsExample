@@ -40,7 +40,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mel182.blurexample.R
 import com.mel182.blurexample.data.GradientScreenType
-import com.mel182.blurexample.ui.RequiresGradientBlur
 
 /**
  * Blur gradient blur screen composable

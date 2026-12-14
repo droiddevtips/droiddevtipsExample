@@ -1,4 +1,4 @@
-package com.mel182.blurexample.ui
+package com.mel182.blurexample.ui.item
 
 import android.os.Build
 import androidx.compose.foundation.Image

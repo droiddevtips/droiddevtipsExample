@@ -1,4 +1,4 @@
-package com.mel182.blurexample.ui
+package com.mel182.blurexample.ui.item
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
