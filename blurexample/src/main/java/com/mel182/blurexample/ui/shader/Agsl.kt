@@ -16,7 +16,6 @@ const val FOCUS_MASK = """
     half4 main(float2 coord) {
         float dist = distance(coord, size * 0.5);
         float shortSide = min(size.x, size.y);
-        // 0 inside the inner circle, 1 beyond the outer one
         float amount = smoothstep(shortSide * 0.2, shortSide * 0.5, dist);
         return half4(0.0, 0.0, 0.0, amount);
     }
