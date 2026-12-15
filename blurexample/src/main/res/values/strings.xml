@@ -14,8 +14,6 @@
     <string name="shape_cut_corner">CutCornerShape</string>
 
     <string name="unsupported_feature_message">This feature is not supported on this device running api level (%1$d).\nThe minimum required version is Android Tiramisu (Api %2$d) or higher.</string>
-    <string name="shader_example_description">In this shader example, we\'ll create a \'focus circle\' so the image remain sharp in the middle and gets progressively blurrier towards the edges.\nCheck the source code in the 'shader' directory in 'ui'.</string>
-
-<!--    In this shader example, we'll create a 'focus circle' so the image remain sharp in the middle and gets progressively blurrier towards the edges. Check the source code in the 'shader' directory in 'ui'.-->
+    <string name="shader_example_description">In this shader example, we\'ll create a \'focus circle\' so the image remain sharp in the middle and gets progressively blurrier towards the edges.\nCheck the source code in the \'shader\' directory in \'ui\'.</string>
 
 </resources>
