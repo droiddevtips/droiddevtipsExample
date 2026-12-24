@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
+        android:name=".app.KeyStoreApp"
         android:allowBackup="true"
         android:icon="@mipmap/app_icon_background"
         android:label="@string/app_name"
@@ -9,7 +10,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DroidDevTipsExamples">
         <activity
-            android:name=".KeyStoreExampleMainActivity"
+            android:name=".ui.KeyStoreExampleMainActivity"
             android:exported="true"
             android:theme="@style/Theme.DroidDevTipsExamples"
             android:windowSoftInputMode="adjustResize">
