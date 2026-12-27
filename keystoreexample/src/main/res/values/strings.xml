@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">Keystore</string>
+    <string name="keystore_without_auth_title">Keystore without Auth required</string>
+    <string name="keystore_with_auth_title">Keystore with Auth required</string>
+    <string name="no_item_selected">No Item selected</string>
+    <string name="encrypt">Encrypt</string>
+    <string name="encrypted_text">Encrypted text</string>
+    <string name="decrypted_text">Decrypted text</string>
+    <string name="biometric_not_available">Biometric authentication is not available or not enrolled</string>
+    <string name="authenticate">Authenticate</string>
+    <string name="cancel">Cancel</string>
+    <string name="biometric_request_sub_title">Confirm your identity to encrypt data</string>
 </resources>

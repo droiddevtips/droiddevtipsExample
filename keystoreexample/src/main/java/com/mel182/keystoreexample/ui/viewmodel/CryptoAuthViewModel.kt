@@ -1,4 +1,4 @@
-package com.mel182.keystoreexample.ui
+package com.mel182.keystoreexample.ui.viewmodel
 
 import androidx.lifecycle.ViewModel
 import com.mel182.keystoreexample.data.CryptoAuth
